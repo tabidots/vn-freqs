@@ -12,6 +12,6 @@ This data is based on:
 
 - **OpenSubtitles2016 Vietnamese corpus**, originally described in:  
   Lison, P. & Tiedemann, J. (2016). *OpenSubtitles2016: Extracting Large Parallel Corpora from Movie and TV Subtitles.* Proceedings of LREC 2016.  
-  I used the cleaned and compiled version available [here](https://github.com/sinhngn/English-Vietnamese-parallel-corpus-context.
+  I used the cleaned and compiled version available [here](https://github.com/sinhngn/English-Vietnamese-parallel-corpus-context).
 
 Before word frequencies were calculated, both corpora were first combined and tokenized using `pyvi` ([GitHub](https://github.com/trungtv/pyvi)), and then words were normalized to account for orthographic differences (tone mark placement in ambiguous cases, differences in capitalization, and the use of final *i/y*). 
